@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Books</title>
+</head>
+<body>
+  <h1>All Books</h1>
+
+  <ul>
+    <% books.forEach(function(book) { %>
+      <li><%= book.bookNo %>. <%= book.bookName %></li>
+    <% }); %>
+  </ul>
+
+  <h3>Add New Book</h3>
+  <form action="/books" method="POST">
+    <input type="text" name="bookName" placeholder="Book name" required />
+    <button type="submit">Add</button>
+  </form>
+
+  <br>
+  <a href="/">Back to Home</a>
+</body>
+</html>
